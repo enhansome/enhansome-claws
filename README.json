@@ -15,11 +15,11 @@
             "id": 1103012935,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-12-01T11:04:51Z",
-            "open_issues": 9523,
+            "last_commit": "2026-12-02T17:43:01Z",
+            "open_issues": 9652,
             "owner": "openclaw",
             "repo": "openclaw",
-            "stars": 395493,
+            "stars": 395572,
             "topics": [
               "ai",
               "assistant",
@@ -44,11 +44,11 @@
             "id": 1024554267,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-12-01T11:03:55Z",
-            "open_issues": 54126,
+            "last_commit": "2026-12-02T17:40:35Z",
+            "open_issues": 54018,
             "owner": "NousResearch",
             "repo": "hermes-agent",
-            "stars": 267403,
+            "stars": 267736,
             "topics": [
               "ai",
               "ai-agent",
@@ -79,11 +79,11 @@
             "id": 1147094660,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-12-01T10:23:47Z",
-            "open_issues": 866,
+            "last_commit": "2026-12-02T16:27:12Z",
+            "open_issues": 862,
             "owner": "HKUDS",
             "repo": "nanobot",
-            "stars": 50474,
+            "stars": 50497,
             "topics": [
               "agent-framework",
               "ai-agent",
@@ -121,11 +121,11 @@
             "id": 575865240,
             "language": "Python",
             "license": "AGPL-3.0",
-            "last_commit": "2026-12-01T09:19:13Z",
-            "open_issues": 1305,
+            "last_commit": "2026-12-02T16:55:53Z",
+            "open_issues": 1324,
             "owner": "AstrBotDevs",
             "repo": "AstrBot",
-            "stars": 47808,
+            "stars": 47865,
             "topics": [
               "agent",
               "ai",
@@ -160,11 +160,11 @@
             "id": 1156956890,
             "language": "Rust",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-01T11:04:18Z",
-            "open_issues": 1287,
+            "last_commit": "2026-12-02T11:52:57Z",
+            "open_issues": 1274,
             "owner": "zeroclaw-labs",
             "repo": "zeroclaw",
-            "stars": 33658,
+            "stars": 33669,
             "topics": [
               "agent",
               "agentic",
@@ -190,11 +190,11 @@
             "id": 1146738089,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-30T23:39:32Z",
-            "open_issues": 1075,
+            "last_commit": "2026-12-02T12:37:44Z",
+            "open_issues": 1083,
             "owner": "nanocoai",
             "repo": "nanoclaw",
-            "stars": 31196,
+            "stars": 31203,
             "topics": [
               "ai-agents",
               "ai-assistant",
@@ -223,10 +223,10 @@
             "language": "Go",
             "license": "MIT",
             "last_commit": "2026-11-26T17:15:31Z",
-            "open_issues": 30,
+            "open_issues": 32,
             "owner": "sipeed",
             "repo": "picoclaw",
-            "stars": 30181,
+            "stars": 30179,
             "topics": []
           },
           "first_seen": "2026-08-28T06:14:08.386Z"
@@ -247,7 +247,7 @@
             "open_issues": 141,
             "owner": "RightNow-AI",
             "repo": "openfang",
-            "stars": 18297,
+            "stars": 18303,
             "topics": [
               "agent-framework",
               "ai-agents",
@@ -304,7 +304,7 @@
             "open_issues": 113,
             "owner": "nullclaw",
             "repo": "nullclaw",
-            "stars": 8245,
+            "stars": 8246,
             "topics": [
               "ai",
               "assistant",
@@ -330,7 +330,7 @@
             "open_issues": 112,
             "owner": "memovai",
             "repo": "mimiclaw",
-            "stars": 5847,
+            "stars": 5850,
             "topics": [
               "ai",
               "assistant",
@@ -360,7 +360,7 @@
             "open_issues": 72,
             "owner": "TinyAGI",
             "repo": "tinyagi",
-            "stars": 3636,
+            "stars": 3638,
             "topics": []
           },
           "first_seen": "2026-08-28T06:14:08.386Z"
@@ -381,7 +381,7 @@
             "open_issues": 128,
             "owner": "moltis-org",
             "repo": "moltis",
-            "stars": 2991,
+            "stars": 2994,
             "topics": [
               "ai-agent",
               "ai-assistant",
@@ -436,7 +436,7 @@
             "open_issues": 20,
             "owner": "unitedbyai",
             "repo": "droidclaw",
-            "stars": 1629,
+            "stars": 1628,
             "topics": []
           },
           "first_seen": "2026-08-28T06:14:08.386Z"
@@ -457,7 +457,7 @@
             "open_issues": 18,
             "owner": "louisho5",
             "repo": "picobot",
-            "stars": 1341,
+            "stars": 1340,
             "topics": []
           },
           "first_seen": "2026-08-28T06:14:08.386Z"
@@ -474,11 +474,11 @@
             "id": 1152019564,
             "language": "Rust",
             "license": "MIT",
-            "last_commit": "2026-12-01T08:12:18Z",
+            "last_commit": "2026-12-02T17:42:00Z",
             "open_issues": 1,
             "owner": "microclaw",
             "repo": "microclaw",
-            "stars": 758,
+            "stars": 759,
             "topics": [
               "bot",
               "nanoclaw",
@@ -504,7 +504,7 @@
             "open_issues": 70,
             "owner": "qhkm",
             "repo": "zeptoclaw",
-            "stars": 654,
+            "stars": 655,
             "topics": [
               "ai",
               "ai-assistant",
@@ -530,7 +530,7 @@
             "open_issues": 8,
             "owner": "brendanhogan",
             "repo": "hermitclaw",
-            "stars": 327,
+            "stars": 328,
             "topics": []
           },
           "first_seen": "2026-08-28T06:14:08.386Z"
@@ -598,7 +598,7 @@
             "id": 1159321596,
             "language": "C",
             "license": "MIT",
-            "last_commit": "2026-11-29T12:05:16Z",
+            "last_commit": "2026-12-02T13:06:19Z",
             "open_issues": 8,
             "owner": "genlayerlabs",
             "repo": "subzeroclaw",
@@ -879,8 +879,8 @@
             "id": 1237065288,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-30T22:05:11Z",
-            "open_issues": 10,
+            "last_commit": "2026-12-02T16:17:00Z",
+            "open_issues": 11,
             "owner": "moxxy-ai",
             "repo": "moxxy",
             "stars": 6,
@@ -935,7 +935,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T11:05:14.351Z",
+    "last_updated": "2026-12-02T17:43:28.155Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome AI agents inspired by OpenClaw",
